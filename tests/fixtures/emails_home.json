@@ -2,8 +2,8 @@
   {
     "id": "m_00001",
     "threadId": "t_00001",
-    "internalDate": 1755864900000,
-    "ts": "2025-08-22T08:15:00-04:00",
+    "internalDate": "1758111300000",
+    "ts": "2025-09-17T08:15:00-04:00",
     "from": "rrhh@home.cl",
     "to": [
       "carolina@home.cl"
@@ -30,7 +30,7 @@
       "headers": [
         {
           "name": "Date",
-          "value": "Fri, 22 Aug 2025 08:15:00 -0400"
+          "value": "Wed, 17 Sep 2025 08:15:00 -0400"
         }
       ],
       "mimeType": "text/plain"
@@ -39,8 +39,8 @@
   {
     "id": "m_00002",
     "threadId": "t_00002",
-    "internalDate": 1755869400000,
-    "ts": "2025-08-22T09:30:00-04:00",
+    "internalDate": "1758115800000",
+    "ts": "2025-09-17T09:30:00-04:00",
     "from": "mall1@mall1.cl",
     "to": [
       "carolina@home.cl"
@@ -67,7 +67,7 @@
       "headers": [
         {
           "name": "Date",
-          "value": "Fri, 22 Aug 2025 09:30:00 -0400"
+          "value": "Wed, 17 Sep 2025 09:30:00 -0400"
         }
       ],
       "mimeType": "text/plain"
@@ -76,8 +76,8 @@
   {
     "id": "m_00003",
     "threadId": "t_00003",
-    "internalDate": 1755873900000,
-    "ts": "2025-08-22T10:45:00-04:00",
+    "internalDate": "1758120300000",
+    "ts": "2025-09-17T10:45:00-04:00",
     "from": "tienda9@home.cl",
     "to": [
       "carolina@home.cl"
@@ -104,7 +104,7 @@
       "headers": [
         {
           "name": "Date",
-          "value": "Fri, 22 Aug 2025 10:45:00 -0400"
+          "value": "Wed, 17 Sep 2025 10:45:00 -0400"
         }
       ],
       "mimeType": "text/plain"
@@ -113,8 +113,8 @@
   {
     "id": "m_00004",
     "threadId": "t_00004",
-    "internalDate": 1755878400000,
-    "ts": "2025-08-22T12:00:00-04:00",
+    "internalDate": "1758124800000",
+    "ts": "2025-09-17T12:00:00-04:00",
     "from": "ti@home.cl",
     "to": [
       "carolina@home.cl"
@@ -140,7 +140,7 @@
       "headers": [
         {
           "name": "Date",
-          "value": "Fri, 22 Aug 2025 12:00:00 -0400"
+          "value": "Wed, 17 Sep 2025 12:00:00 -0400"
         }
       ],
       "mimeType": "text/plain"
@@ -149,8 +149,8 @@
   {
     "id": "m_00005",
     "threadId": "t_00005",
-    "internalDate": 1755882900000,
-    "ts": "2025-08-22T13:15:00-04:00",
+    "internalDate": "1758129300000",
+    "ts": "2025-09-17T13:15:00-04:00",
     "from": "prov1@acme.com",
     "to": [
       "carolina@home.cl"
@@ -176,7 +176,7 @@
       "headers": [
         {
           "name": "Date",
-          "value": "Fri, 22 Aug 2025 13:15:00 -0400"
+          "value": "Wed, 17 Sep 2025 13:15:00 -0400"
         }
       ],
       "mimeType": "text/plain"
@@ -185,8 +185,8 @@
   {
     "id": "m_00006",
     "threadId": "t_00006",
-    "internalDate": 1755895200000,
-    "ts": "2025-08-22T16:40:00-04:00",
+    "internalDate": "1758141600000",
+    "ts": "2025-09-17T16:40:00-04:00",
     "from": "finanzas@home.cl",
     "to": [
       "carolina@home.cl"
@@ -212,7 +212,7 @@
       "headers": [
         {
           "name": "Date",
-          "value": "Fri, 22 Aug 2025 16:40:00 -0400"
+          "value": "Wed, 17 Sep 2025 16:40:00 -0400"
         }
       ],
       "mimeType": "text/plain"
@@ -221,8 +221,8 @@
   {
     "id": "m_00007",
     "threadId": "t_00007",
-    "internalDate": 1755778500000,
-    "ts": "2025-08-21T08:15:00-04:00",
+    "internalDate": "1758024900000",
+    "ts": "2025-09-16T08:15:00-04:00",
     "from": "prov3@acme.com",
     "to": [
       "tienda9@home.cl"
@@ -252,7 +252,7 @@
       "headers": [
         {
           "name": "Date",
-          "value": "Thu, 21 Aug 2025 08:15:00 -0400"
+          "value": "Tue, 16 Sep 2025 08:15:00 -0400"
         }
       ],
       "mimeType": "text/plain"
@@ -261,8 +261,8 @@
   {
     "id": "m_00008",
     "threadId": "t_00008",
-    "internalDate": 1755783000000,
-    "ts": "2025-08-21T09:30:00-04:00",
+    "internalDate": "1758029400000",
+    "ts": "2025-09-16T09:30:00-04:00",
     "from": "tienda2@home.cl",
     "to": [
       "carolina@home.cl"
@@ -288,7 +288,7 @@
       "headers": [
         {
           "name": "Date",
-          "value": "Thu, 21 Aug 2025 09:30:00 -0400"
+          "value": "Tue, 16 Sep 2025 09:30:00 -0400"
         }
       ],
       "mimeType": "text/plain"
@@ -297,8 +297,8 @@
   {
     "id": "m_00009",
     "threadId": "t_00009",
-    "internalDate": 1755787500000,
-    "ts": "2025-08-21T10:45:00-04:00",
+    "internalDate": "1758033900000",
+    "ts": "2025-09-16T10:45:00-04:00",
     "from": "rrhh@home.cl",
     "to": [
       "carolina@home.cl"
@@ -324,7 +324,7 @@
       "headers": [
         {
           "name": "Date",
-          "value": "Thu, 21 Aug 2025 10:45:00 -0400"
+          "value": "Tue, 16 Sep 2025 10:45:00 -0400"
         }
       ],
       "mimeType": "text/plain"
@@ -333,8 +333,8 @@
   {
     "id": "m_00010",
     "threadId": "t_00010",
-    "internalDate": 1755792000000,
-    "ts": "2025-08-21T12:00:00-04:00",
+    "internalDate": "1758038400000",
+    "ts": "2025-09-16T12:00:00-04:00",
     "from": "sup1@home.cl",
     "to": [
       "carolina@home.cl"
@@ -360,7 +360,7 @@
       "headers": [
         {
           "name": "Date",
-          "value": "Thu, 21 Aug 2025 12:00:00 -0400"
+          "value": "Tue, 16 Sep 2025 12:00:00 -0400"
         }
       ],
       "mimeType": "text/plain"
@@ -369,8 +369,8 @@
   {
     "id": "m_00011",
     "threadId": "t_00011",
-    "internalDate": 1755796500000,
-    "ts": "2025-08-21T13:15:00-04:00",
+    "internalDate": "1758042900000",
+    "ts": "2025-09-16T13:15:00-04:00",
     "from": "logistica@home.cl",
     "to": [
       "carolina@home.cl"
@@ -396,7 +396,7 @@
       "headers": [
         {
           "name": "Date",
-          "value": "Thu, 21 Aug 2025 13:15:00 -0400"
+          "value": "Tue, 16 Sep 2025 13:15:00 -0400"
         }
       ],
       "mimeType": "text/plain"
@@ -405,8 +405,8 @@
   {
     "id": "m_00012",
     "threadId": "t_00012",
-    "internalDate": 1755808800000,
-    "ts": "2025-08-21T16:40:00-04:00",
+    "internalDate": "1758055200000",
+    "ts": "2025-09-16T16:40:00-04:00",
     "from": "mall2@mall2.cl",
     "to": [
       "carolina@home.cl"
@@ -432,7 +432,7 @@
       "headers": [
         {
           "name": "Date",
-          "value": "Thu, 21 Aug 2025 16:40:00 -0400"
+          "value": "Tue, 16 Sep 2025 16:40:00 -0400"
         }
       ],
       "mimeType": "text/plain"

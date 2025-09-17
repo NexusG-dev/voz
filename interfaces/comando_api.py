@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import os
 import time
+import json
 import unicodedata
 from typing import Any, Dict, Tuple
 
@@ -161,6 +162,17 @@ def procesar_comando() -> Any:
     # ⏱️ métrica de duración
     t = Timer.start()
 
+    # DEBUG: mostrar raw body y headers para entender por qué request.get_json puede devolver {}
+    try:
+        raw_body = request.get_data(as_text=True)
+        print("📥 RAW request.data (repr):", repr(raw_body))
+        try:
+            print("📥 headers:", dict(request.headers))
+        except Exception:
+            pass
+    except Exception as _:
+        print("📥 RAW request.data: error al leer raw body")
+
     data = request.get_json(silent=True) or {}
     print("📥 JSON recibido:", data)
 
@@ -223,7 +235,18 @@ def procesar_comando() -> Any:
 
         # Métricas
         duration_ms = t.ms()
-        items = len(resultado) if isinstance(resultado, list) else 1
+
+        # Normalizar resultado e items para observabilidad
+        if resultado is None:
+            items = 0
+            normalized_data = []
+        elif isinstance(resultado, list):
+            items = len(resultado)
+            normalized_data = resultado
+        else:
+            # dict/str/primitive -> treat as single item
+            items = 1
+            normalized_data = resultado
 
         # Métricas de retry agregadas (éxitos)
         retry_stats = consume_gmail_retry_stats()
@@ -245,10 +268,22 @@ def procesar_comando() -> Any:
         )
         print(f"⏱️ comando_api duration_ms={duration_ms:.2f}")
 
-        # Respuesta uniforme
+        # Respuesta uniforme y trazable
+        payload: Dict[str, Any] = {"ok": True, "intencion": accion, "items": items}
+
         if isinstance(resultado, str):
-            return jsonify({"ok": True, "respuesta": resultado})
-        return jsonify({"ok": True, "data": resultado})
+            payload["respuesta"] = resultado
+        else:
+            payload["data"] = normalized_data
+
+        # Debug: imprimir payload completo para rastreo front/back
+        try:
+            print("📤 Response payload:", json.dumps(payload, ensure_ascii=False))
+        except Exception:
+            # Fallback si json.dumps falla por tipos no serializables
+            print("📤 Response payload (repr):", repr(payload))
+
+        return jsonify(payload), 200
 
     except RetryError as re:
         # Error tras reintentos: responder amable y loggear métricas de robustez
